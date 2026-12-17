@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Вход — КиноСписок</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="login-body">
+    <div class="login-box">
+        <div class="logo logo-big">Кино<span>Список</span></div>
+        <p class="login-text">Список фильмов, которые вы хотите посмотреть</p>
+
+        <div class="tabs">
+            <button class="tab active" data-mode="login">Вход</button>
+            <button class="tab" data-mode="register">Регистрация</button>
+        </div>
+
+        <form id="auth-form">
+            <label>Логин
+                <input type="text" id="login" maxlength="30" autocomplete="username" required>
+            </label>
+            <label>Пароль
+                <input type="password" id="password" autocomplete="current-password" required>
+            </label>
+            <label id="password2-row" class="hidden">Повторите пароль
+                <input type="password" id="password2" autocomplete="new-password">
+            </label>
+            <div id="auth-error" class="form-error hidden"></div>
+            <button type="submit" id="auth-submit" class="btn btn-primary btn-wide">Войти</button>
+        </form>
+        <p class="hint">Для проверки можно войти под демо-пользователем: <b>demo</b> / <b>demo123</b></p>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/login.js') }}"></script>
+</body>
+</html>

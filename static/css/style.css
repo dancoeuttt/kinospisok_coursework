@@ -1,0 +1,470 @@
+/* КиноСписок — общие стили */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 15px;
+    color: #222;
+    background: #f2f3f7;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* ---------- шапка */
+
+.header {
+    background: #24263a;
+    color: #fff;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.logo span {
+    color: #f5b21b;
+}
+
+.user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* ---------- кнопки и поля */
+
+.btn {
+    padding: 8px 14px;
+    border: 1px solid #c9ccd6;
+    border-radius: 6px;
+    background: #fff;
+    color: #222;
+    font: inherit;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #eef0f5;
+}
+
+.btn-primary {
+    background: #3b5bdb;
+    border-color: #3b5bdb;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: #2f4bc0;
+}
+
+.btn-light {
+    background: transparent;
+    border-color: #6b6f8a;
+    color: #fff;
+}
+
+.btn-light:hover {
+    background: #34374f;
+}
+
+.btn-wide {
+    width: 100%;
+    margin-top: 8px;
+}
+
+.icon-btn {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: 1px solid #d5d8e0;
+    border-radius: 6px;
+    background: #fff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.icon-btn:hover {
+    background: #eef0f5;
+}
+
+.icon-btn.ok {
+    color: #2b8a3e;
+}
+
+.icon-btn.del {
+    color: #c92a2a;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 7px 9px;
+    border: 1px solid #c9ccd6;
+    border-radius: 6px;
+    font: inherit;
+    background: #fff;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #3b5bdb;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #555;
+}
+
+label input, label select, label textarea {
+    margin-top: 4px;
+    color: #222;
+}
+
+.form-error {
+    margin: 6px 0;
+    padding: 8px 10px;
+    border-radius: 6px;
+    background: #ffe3e3;
+    color: #c92a2a;
+    font-size: 14px;
+}
+
+/* ---------- статистика */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin: 20px 0;
+}
+
+.stat {
+    padding: 14px 18px;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.stat-num {
+    font-size: 28px;
+    font-weight: bold;
+    color: #3b5bdb;
+}
+
+.stat-label {
+    color: #777;
+}
+
+/* ---------- панель со списком */
+
+.panel {
+    padding: 18px 20px;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.toolbar h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.toolbar-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.filters {
+    display: grid;
+    grid-template-columns: auto 1fr 170px 170px;
+    gap: 10px;
+    align-items: center;
+    margin: 16px 0;
+}
+
+.status-tabs {
+    display: flex;
+    gap: 6px;
+}
+
+.chip {
+    padding: 7px 12px;
+    border: 1px solid #c9ccd6;
+    border-radius: 16px;
+    background: #fff;
+    font: inherit;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.chip.active {
+    background: #24263a;
+    border-color: #24263a;
+    color: #fff;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table.movies {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.movies th {
+    padding: 9px 8px;
+    border-bottom: 2px solid #e1e3ea;
+    text-align: left;
+    font-size: 13px;
+    color: #666;
+    white-space: nowrap;
+}
+
+.movies td {
+    padding: 9px 8px;
+    border-bottom: 1px solid #eceef3;
+    vertical-align: middle;
+}
+
+.movies tr:hover td {
+    background: #f8f9fc;
+}
+
+.movie-title {
+    font-weight: 600;
+}
+
+.movie-note {
+    margin-top: 2px;
+    font-size: 13px;
+    color: #888;
+}
+
+.col-actions {
+    width: 120px;
+}
+
+.actions {
+    display: flex;
+    gap: 5px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 10px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.badge-planned { background: #e7f0ff; color: #1c4fbf; }
+.badge-watched { background: #e3f7e8; color: #237a35; }
+.prio-1 { background: #ffe8e8; color: #c92a2a; }
+.prio-2 { background: #fff3db; color: #a8650a; }
+.prio-3 { background: #eeeff3; color: #666; }
+
+.rating {
+    font-weight: 600;
+}
+
+.empty {
+    padding: 30px 0;
+    text-align: center;
+    color: #888;
+}
+
+.footer {
+    padding: 20px 0;
+    text-align: center;
+    color: #999;
+    font-size: 13px;
+}
+
+/* ---------- диалоговые окна */
+
+dialog {
+    width: 500px;
+    max-width: calc(100% - 32px);
+    padding: 20px 22px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+}
+
+dialog::backdrop {
+    background: rgba(20, 22, 35, 0.45);
+}
+
+dialog h2 {
+    margin: 0 0 14px;
+    font-size: 20px;
+}
+
+.row {
+    display: flex;
+    gap: 12px;
+}
+
+.row label {
+    flex: 1;
+}
+
+.dialog-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.dialog-buttons .btn {
+    white-space: nowrap;
+}
+
+.dialog-text {
+    margin-top: 0;
+    font-weight: 600;
+}
+
+.random-card {
+    padding: 14px 16px;
+    border-radius: 8px;
+    background: #f4f6fb;
+}
+
+.random-card .r-title {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.random-card .r-info {
+    margin-top: 4px;
+    color: #555;
+}
+
+/* ---------- всплывающее сообщение */
+
+.toast {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    padding: 12px 18px;
+    border-radius: 8px;
+    background: #2b8a3e;
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+
+.toast.error {
+    background: #c92a2a;
+}
+
+/* ---------- страница входа */
+
+.login-body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: #24263a;
+}
+
+.login-box {
+    width: 380px;
+    max-width: calc(100% - 32px);
+    padding: 28px 30px;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.logo-big {
+    font-size: 32px;
+    text-align: center;
+    color: #24263a;
+}
+
+.login-text {
+    margin: 6px 0 18px;
+    text-align: center;
+    color: #777;
+}
+
+.tabs {
+    display: flex;
+    margin-bottom: 16px;
+    border-bottom: 1px solid #e1e3ea;
+}
+
+.tab {
+    flex: 1;
+    padding: 9px;
+    border: none;
+    border-bottom: 3px solid transparent;
+    background: none;
+    font: inherit;
+    color: #777;
+    cursor: pointer;
+}
+
+.tab.active {
+    border-bottom-color: #3b5bdb;
+    color: #222;
+    font-weight: 600;
+}
+
+.hint {
+    margin: 16px 0 0;
+    font-size: 13px;
+    color: #888;
+    text-align: center;
+}
+
+/* ---------- узкие экраны (телефон) */
+
+@media (max-width: 760px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .filters {
+        grid-template-columns: 1fr;
+    }
+
+    .status-tabs {
+        flex-wrap: wrap;
+    }
+
+    .user span {
+        display: none;
+    }
+}
